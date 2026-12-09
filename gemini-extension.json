@@ -1,0 +1,12 @@
+{
+  "name": "djmetry",
+  "version": "1.0.0",
+  "description": "DJ rankings, artist stats, concerts, new releases and booking info from DJMetry.",
+  "mcpServers": {
+    "djmetry": {
+      "httpUrl": "https://mcp.djmetry.com/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
